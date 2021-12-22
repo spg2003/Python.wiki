@@ -1,4 +1,2 @@
 "NoteBook of Python.docx":/media/kali/Learn/3. Programming Lenguch/5. Python/ALL/NoteBook of Python.docx
 ***
-[NoteBook of Python.docx](/media/kali/Learn/3. Programming Lenguch/5. Python/ALL)
-***j
